@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cupons Escondidos da Shopee</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+  .container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+  }
+  h1 {
+    color: #ff4d00;
+    font-size: 34px;
+    margin-bottom: 10px;
+  }
+  p {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+
+  .card {
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+    cursor: pointer;
+    color: #fff;
+    font-weight: bold;
+    position: relative;
+    text-decoration: none;
+    display: block;
+  }
+  .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    filter: brightness(1.05);
+  }
+
+  .moda { background: linear-gradient(135deg,#f48fb1,#c2185b); }
+  .beleza { background: linear-gradient(135deg,#ce93d8,#8e24aa); }
+  .casa { background: linear-gradient(135deg,#ffcc80,#ef6c00); }
+  .mercado { background: linear-gradient(135deg,#a5d6a7,#388e3c); }
+  .bemestar { background: linear-gradient(135deg,#f06292,#d81b60); }
+  .eletronicos { background: linear-gradient(135deg,#4fc3f7,#0288d1); }
+  .esportes { background: linear-gradient(135deg,#4dd0e1,#0097a7); }
+  .automoveis { background: linear-gradient(135deg,#ffa726,#fb8c00); }
+  .bonus-whatsapp { background: linear-gradient(135deg,#25D366,#1ebe57); }
+
+  .card h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    transition: color 0.3s;
+  }
+  .card:hover h2 { color: #fff9c4; }
+
+  .btn {
+    display: inline-block;
+    padding: 14px 22px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.9);
+    color: #ff4d00;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: all 0.3s;
+  }
+  .btn:hover {
+    transform: scale(1.08);
+    background: #fff;
+    color: #cc3b00;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+
+  .btn-whatsapp {
+    background: #25D366;
+    color: #fff;
+  }
+  .btn-whatsapp:hover {
+    background: #1ebe57;
+    color: #fff;
+    transform: scale(1.08);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+
+  #popup {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: #fff;
+    padding: 15px 20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transform: scale(0);
+    transition: transform 0.4s ease;
+    z-index: 9999;
+  }
+  #popup.show { 
+    transform: scale(1);
+    animation: pulse 1.2s infinite alternate;
+  }
+  #popup i { font-size: 20px; }
+
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.05); }
+  }
+
+  footer {
+    margin-top: 40px;
+    font-size: 14px;
+    color: #555;
+  }
+
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s forwards;
+  }
+  .fade-in:nth-child(1) { animation-delay: 0.1s; }
+  .fade-in:nth-child(2) { animation-delay: 0.2s; }
+  .fade-in:nth-child(3) { animation-delay: 0.3s; }
+  .fade-in:nth-child(4) { animation-delay: 0.4s; }
+  .fade-in:nth-child(5) { animation-delay: 0.5s; }
+  .fade-in:nth-child(6) { animation-delay: 0.6s; }
+  .fade-in:nth-child(7) { animation-delay: 0.7s; }
+  .fade-in:nth-child(8) { animation-delay: 0.8s; }
+  .fade-in:nth-child(9) { animation-delay: 0.9s; }
+
+  @keyframes fadeInUp {
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🎁 Cupons Escondidos da Shopee</h1>
+  <p>Escolha a categoria e pegue seu cupom de desconto! Entre no nosso grupo do WhatsApp para receber todos os cupons em primeira mão.</p>
+
+  <div class="grid">
+    <a href="https://s.shopee.com.br/8KgbEzXrWd" target="_blank" class="card fade-in moda">
+      <h2>👗 Moda</h2>
+      <span class="btn">Ver Cupons</span>
+    </a>
+    <a href="https://s.shopee.com.br/60IgT6AeEC" target="_blank" class="card fade-in beleza">
+      <h2>💄 Beleza</h2>
+      <span class="btn">Ver Cupons</span>
+    </a>
+    <a href="https://s.shopee.com.br/2LPO6QROGv" target="_blank" class="card fade-in casa">
+      <h2>🏠 Casa</h2>
+      <span class="btn">Ver Cupons</span>
+    </a>
+    <a href="https://s.shopee.com.br/9fByrXp4Jm" target="_blank" class="card fade-in mercado">
+      <h2>🛒 Mercado</h2>
+      <span class="btn">Ver Cupons</span>
+    </a>
+    <a href="https://s.shopee.com.br/6VEx49RVmW" target="_blank" class="card fade-in bemestar">
+      <h2>💖 Bem Estar Sexual</h2>
+      <span class="btn">Ver Cupons</span>
+    </a>
+    <!-- Card de Eletrônicos corrigido -->
+    <a href="https://s.shopee.com.br/50Q9HU04LC" target="_blank" class="card fade-in eletronicos" style="display: flex; flex-direction: column; justify-content: space-between;">
+      <h2>📱 Eletrônicos</h2>
+      <span class="btn">Ver Cupons</span>
+    </a>
+    <a href="https://s.shopee.com.br/3fulh77Wao" target="_blank" class="card fade-in esportes">
+      <h2>⚽ Esportes e Lazer</h2>
+      <span class="btn">Ver Cupons</span>
+    </a>
+    <a href="https://s.shopee.com.br/7Ko43uVx3o" target="_blank" class="card fade-in automoveis">
+      <h2>🚗 Automóveis e Motocicletas</h2>
+      <span class="btn">Ver Cupons</span>
+    </a>
+    <a href="https://chat.whatsapp.com/J7VLG1cpS02H19oeEtis4T?mode=ems_wa_t" target="_blank" class="card fade-in bonus-whatsapp">
+      <h2>🔥 Cupons Exclusivos</h2>
+      <span class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Entre no Grupo</span>
+    </a>
+  </div>
+
+  <footer>
+    <p>Promoções válidas por tempo limitado. Aproveite enquanto durarem!</p>
+  </footer>
+</div>
+
+<div id="popup">
+  <i class="fab fa-whatsapp"></i> Entre no nosso grupo!
+</div>
+
+<script>
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      const popup = document.getElementById('popup');
+      popup.classList.add('show');
+    }, 3000);
+
+    document.getElementById('popup').addEventListener('click', () => {
+      window.open("https://chat.whatsapp.com/J7VLG1cpS02H19oeEtis4T?mode=ems_wa_t", "_blank");
+    });
+  });
+</script>
+
+</body>
+</html>
